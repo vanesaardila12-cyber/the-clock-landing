@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Clock – Live Your Time Better</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111;
+    }
+    header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 100px 20px 50px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+    header p {
+      font-size: 1.25rem;
+      margin-bottom: 30px;
+    }
+    .cta-btn {
+      background-color: #00b894;
+      color: white;
+      font-weight: bold;
+      font-size: 1.2rem;
+      padding: 15px 40px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: 0.3s;
+      text-decoration: none;
+    }
+    .cta-btn:hover {
+      background-color: #019875;
+    }
+    section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 40px;
+    }
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+    }
+    .feature {
+      max-width: 300px;
+      text-align: center;
+    }
+    .feature img {
+      width: 80px;
+      margin-bottom: 20px;
+    }
+    footer {
+      background-color: #f5f5f5;
+      padding: 40px 20px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #555;
+    }
+    video {
+      max-width: 100%;
+      height: auto;
+      border-radius: 20px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+    input[type="text"], input[type="email"] {
+      padding: 15px;
+      width: 300px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>Don’t just measure time. Live it better.</h1>
+    <p>The Clock is the first smartwatch designed to help you balance productivity and well-being.</p>
+    <a href="#signup" class="cta-btn">I want to be one of the first to try it</a>
+    <img src="clock-mockup.png" alt="The Clock Smartwatch" style="margin-top:50px; max-width:300px;">
+  </header>
+
+  <!-- Demo Video Section -->
+  <section>
+    <h2>See How The Clock Works</h2>
+    <video controls>
+      <source src="demo-video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <p>More than a smartwatch: it’s your personal time coach.</p>
+  </section>
+
+  <!-- Features Section -->
+  <section>
+    <h2>Why The Clock is Different</h2>
+    <div class="features">
+      <div class="feature">
+        <img src="icon-time.png" alt="Time Management">
+        <h3>Smart Time Management</h3>
+        <p>Real-time recommendations based on your habits.</p>
+      </div>
+      <div class="feature">
+        <img src="icon-productivity.png" alt="Productivity">
+        <h3>Productivity & Focus</h3>
+        <p>Track goals and eliminate distractions.</p>
+      </div>
+      <div class="feature">
+        <img src="icon-wellbeing.png" alt="Well-being">
+        <h3>Mindful Well-being</h3>
+        <p>Reminders for breaks, balance, and healthy routines.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sign-Up Section -->
+  <section id="signup">
+    <h2>Be part of the first generation that lives time better</h2>
+    <form id="signupForm">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <button type="submit" class="cta-btn">Join the waiting list</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 The Clock | <a href="#">Privacy</a> | <a href="#">Contact</a></p>
+    <p>Your time deserves more.</p>
+  </footer>
+
+  <!-- Analytics & Form Script -->
+  <script>
+    // Simple form submission tracking
+    document.getElementById('signupForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for signing up!');
+      // Here you would add integration with Mailchimp / Google Sheets / database
+      // Example: gtag('event', 'signup', { 'method': 'landing_page' });
+    });
+  </script>
+
+</body>
+</html>
